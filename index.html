@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пожарная безопасность в жилье</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-fire-extinguisher"></i>
+                    <h1>Пожарная безопасность</h1>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav id="mainNav">
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-home"></i> Главная</a></li>
+                        <li><a href="#rules"><i class="fas fa-book"></i> Правила</a></li>
+                        <li><a href="#simulator"><i class="fas fa-gamepad"></i> Симулятор</a></li>
+                        <li><a href="#test"><i class="fas fa-question-circle"></i> Тест</a></li>
+                        <li><a href="#contacts"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Защитите свой дом от пожара</h2>
+                <p>Узнайте, как предотвратить возгорание и правильно действовать в экстренной ситуации</p>
+                <a href="#rules" class="btn">Начать обучение</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-home"></i>
+                    <h3>80%</h3>
+                    <p>пожаров происходят в жилых помещениях</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>2-3 мин</h3>
+                    <p>до полного охвата помещения огнем</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-life-ring"></i>
+                    <h3>70%</h3>
+                    <p>можно предотвратить при соблюдении правил</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rules Section -->
+    <section class="rules" id="rules">
+        <div class="container">
+            <h2 class="section-title">Основные правила пожарной безопасности</h2>
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <div class="rule-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>Электробезопасность</h3>
+                    <ul>
+                        <li>Не перегружайте розетки</li>
+                        <li>Используйте исправные электроприборы</li>
+                        <li>Не оставляйте зарядные устройства без присмотра</li>
+                    </ul>
+                </div>
+                
+                <div class="rule-card">
+                    <div class="rule-icon">
+                        <i class="fas fa-kitchen-set"></i>
+                    </div>
+                    <h3>Кухонная безопасность</h3>
+                    <ul>
+                        <li>Не оставляйте готовящуюся еду без присмотра</li>
+                        <li>Держите легковоспламеняющиеся предметы подальше от плиты</li>
+                        <li>Регулярно чистите вытяжку и плиту от жира</li>
+                    </ul>
+                </div>
+                
+                <div class="rule-card">
+                    <div class="rule-icon">
+                        <i class="fas fa-smoking"></i>
+                    </div>
+                    <h3>Курение и огонь</h3>
+                    <ul>
+                        <li>Не курите в постели</li>
+                        <li>Тщательно тушите сигареты</li>
+                        <li>Используйте глубокие пепельницы</li>
+                    </ul>
+                </div>
+                
+                <div class="rule-card">
+                    <div class="rule-icon">
+                        <i class="fas fa-fire-extinguisher"></i>
+                    </div>
+                    <h3>Средства защиты</h3>
+                    <ul>
+                        <li>Установите пожарную сигнализацию</li>
+                        <li>Имейте дома огнетушитель</li>
+                        <li>Разработайте план эвакуации</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Section -->
+    <section class="emergency">
+        <div class="container">
+            <h2 class="section-title">Действия при пожаре</h2>
+            <div class="emergency-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Сообщите о пожаре</h3>
+                        <p>Немедленно позвоните по номеру <strong>101</strong> или <strong>112</strong>. Сообщите точный адрес и что горит.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Предупредите соседей</h3>
+                        <p>Постучите в двери соседей, криком предупредите людей о пожаре.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Эвакуируйтесь</h3>
+                        <p>Покиньте помещение, прикрыв рот и нос влажной тканью. Не используйте лифт.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Тушите при возможности</h3>
+                        <p>Если пожар небольшой, попробуйте потушить его самостоятельно с помощью огнетушителя или воды.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simulator Section -->
+    <section class="simulator" id="simulator">
+        <div class="container">
+            <h2 class="section-title">Симулятор действий при пожаре</h2>
+            <div class="simulator-container">
+                <div class="scenario">
+                    <h3>Ситуация: Загорелась кухонная занавеска от плиты</h3>
+                    <div class="scenario-image">
+                        <div class="fire"></div>
+                    </div>
+                    <p class="scenario-desc">Ваши действия:</p>
+                </div>
+                
+                <div class="actions">
+                    <div class="action-btn" data-correct="true">
+                        <i class="fas fa-fire-extinguisher"></i>
+                        <span>Попытаться потушить огнетушителем</span>
+                    </div>
+                    <div class="action-btn" data-correct="false">
+                        <i class="fas fa-water"></i>
+                        <span>Залить водой (опасно при электроприборах!)</span>
+                    </div>
+                    <div class="action-btn" data-correct="false">
+                        <i class="fas fa-wind"></i>
+                        <span>Сбивать занавеску, раздувая пламя</span>
+                    </div>
+                    <div class="action-btn" data-correct="true">
+                        <i class="fas fa-phone"></i>
+                        <span>Вызвать пожарных (101)</span>
+                    </div>
+                </div>
+                
+                <div class="feedback" id="feedback">
+                    <p>Выберите правильные действия в данной ситуации</p>
+                </div>
+                
+                <button class="btn" id="resetSimulator">Начать заново</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Section -->
+    <section class="test" id="test">
+        <div class="container">
+            <h2 class="section-title">Проверьте свои знания</h2>
+            <div class="quiz-container">
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p>Вопрос <span id="currentQuestion">1</span>/5</p>
+                </div>
+                
+                <div class="quiz-question">
+                    <h3 id="questionText">Что нужно сделать в первую очередь при обнаружении пожара?</h3>
+                </div>
+                
+                <div class="quiz-options" id="optionsContainer">
+                    <!-- Options will be inserted by JavaScript -->
+                </div>
+                
+                <div class="quiz-result" id="quizResult">
+                    <p>Выберите один из вариантов ответа</p>
+                </div>
+                
+                <div class="quiz-controls">
+                    <button class="btn-secondary" id="prevBtn" disabled>Назад</button>
+                    <button class="btn" id="nextBtn">Следующий вопрос</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Экстренные контакты</h2>
+            <div class="contacts-grid">
+                <div class="contact-card">
+                    <div class="contact-icon emergency-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Пожарная служба</h3>
+                    <p class="phone-number">101</p>
+                    <p>или</p>
+                    <p class="phone-number">112</p>
+                    <p>Единый номер экстренных служб</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-ambulance"></i>
+                    </div>
+                    <h3>Скорая помощь</h3>
+                    <p class="phone-number">103</p>
+                    <p>Медицинская помощь при травмах и отравлении дымом</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Горячая линия МЧС</h3>
+                    <p class="phone-number">8-800-775-17-17</p>
+                    <p>Консультации по пожарной безопасности (бесплатно)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-fire-extinguisher"></i>
+                    <h3>Пожарная безопасность</h3>
+                    <p>Образовательный проект</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Полезные ссылки</h4>
+                    <ul>
+                        <li><a href="https://www.mchs.gov.ru" target="_blank">Официальный сайт МЧС России</a></li>
+                        <li><a href="https://информирования.рф" target="_blank">Портал информирования населения</a></li>
+                        <li><a href="#rules">Правила безопасности</a></li>
+                        <li><a href="#test">Тест знаний</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Подписка на новости</h4>
+                    <p>Получайте полезные советы по безопасности</p>
+                    <form id="newsletterForm">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Платформа "Пожарная безопасность в жилье". Все права защищены.</p>
+                <p>Материалы носят информационный характер. В экстренной ситуации звоните 101 или 112.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
